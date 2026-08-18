@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>My store</title>
+  </head>
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header>
+      <div class="container">
+        <div class="logo">
+          <h2>🛍️ My Store</h2>
+        </div>
+
+        <div class="cart-icon">
+          🛒
+          <span class="cart-count">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+      <h1>Discover Amazing Products</h1>
+
+      <p>Find the best deals on top quality items.</p>
+    </section>
+
+    <!-- ================= FILTER SECTION ================= -->
+
+    <section class="filters">
+      <!-- Search -->
+
+      <input type="text" placeholder="Search for products..." id="search" />
+
+      <!-- Category -->
+
+      <select id="category">
+        <option>All Categories</option>
+      </select>
+
+      <!-- Min Price -->
+
+      <input type="number" placeholder="Min Price" id="minPrice" />
+
+      <!-- Max Price -->
+
+      <input type="number" placeholder="Max Price" id="maxPrice" />
+
+      <!-- Button -->
+
+      <div class="buttons">
+        <button class="details-btn">View Details</button>
+
+        <button class="cart-btn">Add To Cart</button>
+      </div>
+    </section>
+
+    <!-- ================= SORT ================= -->
+
+    <section class="sort">
+      <select id="sort">
+        <option value="default">Default</option>
+        <option value="lowToHigh">Low to High</option>
+        <option value="highToLow">High to Low</option>
+      </select>
+    </section>
+
+    <!-- ================= CART SUMMARY ================= -->
+
+    <section class="cart-summary" id="cartSection">
+      <div class="cart-card">
+        <div class="cart-header">
+          <h2>🛒 Shopping Cart</h2>
+          <button id="clearCartBtn" class="clear-cart-btn">Clear Cart</button>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+          <!-- Cart items dynamically rendered here -->
+        </div>
+
+        <div class="cart-footer">
+          <div class="cart-totals">
+            <p>
+              Total Quantity :
+              <span id="totalQuantity">0</span>
+            </p>
+
+            <p>
+              Total Price :
+              <span id="totalPrice">$0.00</span>
+            </p>
+          </div>
+          <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products">
+      <div class="container">
+        <!-- Product Card -->
+
+        <!-- كرر الكارد دي بعدين بالـ JavaScript -->
+      </div>
+    </section>
+
+    <!-- ================= PAGINATION ================= -->
+
+    <section class="pagination-section">
+      <div class="container">
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </section>
+
+    <div class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+
+        <img id="modalImage" />
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalCategory"></p>
+
+        <p id="modalDescription"></p>
+
+        <h3 id="modalPrice"></h3>
+
+        <button id="modalAddToCartBtn" class="cart-btn modal-cart-btn">Add To Cart</button>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
